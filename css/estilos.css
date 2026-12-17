@@ -1,0 +1,54 @@
+/* Solo dos colores propios: azul oscuro y ámbar. El resto lo pone Bootstrap. */
+:root {
+  --principal: #1d3557;
+  --acento: #ffb703;
+}
+
+.caja {
+  border: 2px solid var(--principal);
+  border-radius: 1.25rem;
+  overflow: hidden;
+}
+
+.caja .card-header {
+  background: var(--principal);
+  color: #fff;
+}
+
+.btn-principal {
+  background: var(--principal);
+  border-color: var(--principal);
+  color: #fff;
+}
+
+.btn-acento {
+  background: var(--acento);
+  border-color: var(--acento);
+  color: var(--principal);
+  font-weight: 600;
+}
+
+.btn-principal:hover,
+.btn-principal:focus {
+  color: #fff;
+  filter: brightness(1.25);
+}
+
+.btn-acento:hover,
+.btn-acento:focus {
+  color: var(--principal);
+  filter: brightness(0.92);
+}
+
+.form-control:focus {
+  border-color: var(--principal);
+  box-shadow: 0 0 0 0.2rem rgba(29, 53, 87, 0.25);
+}
+
+.titulo-lista {
+  color: var(--principal);
+}
+
+body.bg-light {
+    background-color: #eaf6ff !important;
+}
